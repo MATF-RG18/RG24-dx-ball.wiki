@@ -1,0 +1,3 @@
+## U ovoj verziji je napravljen okvir i kocke koje formiraju trougao, i predstavljaju mete, odnosno kuglica treba da se odbija od njih i unistava ih nakon sto ih pogodi (sto ce biti u nekoj od narednih verzija).
+
+### U narednoj verziji planiram da odradim fiziku loptice, tako da se odbija od okvira i od valjka, a kada promasi valjak loptica se zaustavlja i to ce kasnije predstavljati kraj igre ili gubitak zivota.
