@@ -1,0 +1,3 @@
+## U ovoj verziji valjak kojim treba da "hvatamo" kuglicu moze da se kontrolise misem, tako sto ga pomeramo levo-desno pri cemo smo prethodno pritisnuli i zadrzali levi taster misa. Takodje su dodata i 3 nivoa igrice, tako sto kada unistimo sve kuglice u jednom nivou prelazimo na sledeci.
+
+### U sledecoj verziji igrica ce biti kompletirana. Dodat je ispis rezultata koji se uvecava nakon svake pogodjene mete, broj preostalih zivota, kao i broj nivoa na kom smo trenutno, uz jos par sitnih dodataka.
